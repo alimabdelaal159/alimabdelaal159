@@ -16,12 +16,7 @@
 <img src="assets/stack-platform.svg" alt="stack: platform" width="100%">
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,redhat,linux,bash,git,githubactions,ansible,terraform,aws" alt="platform stack">
-  <br>
-  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white" alt="OpenShift">
-  <img src="https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white" alt="RHEL">
-  <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware">
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,redhat,linux,bash,git,githubactions,ansible,terraform,aws" alt="platform stack"><img src="assets/icons/openshift.svg" alt="OpenShift" height="48"><img src="assets/icons/vmware.svg" alt="VMware" height="48"><img src="assets/icons/cicd.svg" alt="CI/CD" height="48">
 </p>
 
 <img src="assets/stack-code.svg" alt="stack: code" width="100%">

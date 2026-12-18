@@ -13,8 +13,6 @@
 
 <img src="assets/about.svg" alt="about" width="100%">
 
-<img src="assets/work.svg" alt="work" width="100%">
-
 <img src="assets/stack-platform.svg" alt="stack: platform" width="100%">
 
 <p>

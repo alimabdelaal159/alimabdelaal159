@@ -11,7 +11,7 @@
   <a href="mailto:alimabdelaal159@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<img src="assets/about.svg" alt="about" width="100%">
+<img src="assets/about-graph.svg" alt="about" width="100%">
 
 <img src="assets/stack-platform.svg" alt="stack: platform" width="100%">
 

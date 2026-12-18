@@ -1,72 +1,70 @@
-<h1 align="center">Hi 👋, I'm Ali Abdelaal</h1>
-
 <p align="center">
-  <em>Digital Transformation Engineer — modernizing applications and moving them onto container platforms.</em>
+  <img src="banner.png" alt="Ali Abdelaal - Digital Transformation Engineer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ali-mohamed-abdelaal-638784170/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:alimabdelaal159@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <b>Digital Transformation Engineer</b> who moves legacy applications onto container platforms.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:alimabdelaal159@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-### About Me
+### 🟥 about `git log --oneline`
 
-- 🚀 **Digital Transformation Engineer** — I take applications from legacy setups to modern, containerized platforms
-- ☸️ Day to day: **Docker, Kubernetes, OpenShift**, and **Linux**
-- 🎨 I also build the **frontend** side, so I can carry a product from interface to deployment
-- 🌱 Currently learning **TECH_OR_TOPIC**
-- 💬 Ask me about **containerization, orchestration, and platform migration**
-- 📫 Reach me at **alimabdelaal159@gmail.com**
+```text
+4f2a9c1 (HEAD -> main) modernizing apps: legacy setups -> containerized platforms
+b7d3e08 day to day: Docker, Kubernetes, OpenShift and Linux
+91ac5f4 build the frontend side too, so a product goes from interface to deployment
+e60c2b7 replacing manual steps with repeatable automation
+3a8d1f6 earned CKS, CKA, EX280, RHCSA and AWS Practitioner
+c05b7e2 init: Digital Transformation Engineer
+```
 
----
+### 🟥 work `ls ~/work`
 
-### What I Work On
+```text
+application-modernization/   breaking monoliths into containerized services
+platform-engineering/        Kubernetes and OpenShift clusters that teams can actually ship to
+frontend-delivery/           building interfaces and wiring them into the deployment pipeline
+automation/                  Ansible, Terraform and CI/CD instead of manual steps
+```
 
-- **Application modernization** — breaking monoliths into containerized services
-- **Platform engineering** — Kubernetes and OpenShift clusters that teams can actually ship to
-- **Frontend delivery** — building interfaces and wiring them into the deployment pipeline
-- **Automation** — replacing manual steps with repeatable ones
+### 🟥 stack `ls ~/stack`
 
----
-
-### Tech Stack
-
-**Platform &amp; Infrastructure**
+**Platform & Infrastructure**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,redhat,linux,bash,git,githubactions&perline=10" alt="Infrastructure stack">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,redhat,linux,bash,git,githubactions,ansible,terraform,aws" alt="platform stack">
 </p>
 
-**Frontend**
+<img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white" alt="OpenShift">
+<img src="https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white" alt="RHEL">
+<img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware">
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD">
+
+**Languages & Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&perline=10" alt="Frontend stack">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,tailwind" alt="languages and frontend stack">
 </p>
 
-<!-- Icons come from https://skillicons.dev — add or remove entries in the ?i= list. -->
+### 🟥 certifications `cat certifications.txt`
 
----
-<!---
-### Featured Projects
+```text
+[x] CKS     Certified Kubernetes Security Specialist
+[x] CKA     Certified Kubernetes Administrator
+[x] EX280   Red Hat Certified OpenShift Administrator
+[x] RHCSA   Red Hat Certified System Administrator
+[x] AWS     Cloud Practitioner
+```
 
-| Project | Description | Stack |
-|---|---|---|
-| [**project-one**](https://github.com/alimabdelaal159/project-one) | One sentence on what it does. | React, Docker |
-| [**project-two**](https://github.com/alimabdelaal159/project-two) | One sentence on what it does. | Kubernetes, Helm |
-| [**project-three**](https://github.com/alimabdelaal159/project-three) | One sentence on what it does. | OpenShift, Linux |
+### 🟥 contact `echo $REACH_ME`
 
----
-
-### GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alimabdelaal159&show_icons=true&hide_border=true&theme=tokyonight" alt="Stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimabdelaal159&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alimabdelaal159&color=blueviolet&style=flat" alt="Profile views">
-</p>
--->
+```text
+email     alimabdelaal159@gmail.com
+ask me    containerization, orchestration and platform migration
+```
